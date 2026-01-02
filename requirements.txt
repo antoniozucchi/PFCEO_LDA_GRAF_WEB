@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+matplotlib
+chardet
+reliability
+openpyxl
+python-docx
